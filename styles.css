@@ -1,0 +1,81 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 15px;
+}
+
+main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #2a2a2a;
+    margin-bottom: 20px;
+}
+
+button {
+    display: block;
+    margin: 0 auto 30px;
+    padding: 12px 30px;
+    background-color: #2738F5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1e28b8;
+}
+
+#contenedor-equipos {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:left;
+    gap: 20px;
+}
+
+.practice-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 1.5rem;
+    max-width: 280px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.practice-card:hover {
+    border-color: #2738F5;
+    box-shadow: 0 8px 20px rgba(39, 56, 245, 0.15);
+    transform: translateY(-5px);
+}
+
+.practice-card img {
+    border-radius: 6px;
+    margin-bottom: 15px;
+    background-color: #f9f9f9;
+}
+
+.practice-title {
+    color: #2738F5;
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.practice-description {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 10px 0;
+}
+
+.practice-card p {
+    margin: 8px 0;
+    color: #2a2a2a;
+}
